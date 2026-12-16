@@ -1,0 +1,107 @@
+.header1 {
+	width: 1905px;
+}
+
+.Bit {
+	background-color: rgb(147, 117, 255);
+	color:rgb(255, 255, 255);
+	text-align: left;
+	margin: 0%;
+	height: 40px;
+	padding: 0%;
+}
+
+.Forge {
+	background-color: rgb(147, 117, 255);
+	color:rgb(55, 0, 255);
+	text-align: left;
+	margin: 0%;
+  	padding: 0%;
+}
+
+.setmanahardware {
+	background-color:rgb(55, 0, 255);
+	color:rgb(255, 255, 255);
+	width: 150px;
+	border:blue;
+	border-radius: 10px;
+}
+
+.muntapc {
+	color:white;
+}
+
+.normal {
+	font-size: 110%;
+	font-weight: bold;
+}
+
+.money {
+	font-size: 120%;
+	font-weight: bold;
+	color: rgb(205,0,0)
+}
+
+.small {
+	font-size: 90%;
+	font-weight: bold;
+	color: rgb(155, 155, 155);
+}
+
+.cpu1 {
+	border-radius: 10px;
+	border: 2px solid rgb(205,205,205);
+    background-color: rgb(255,255,255);
+	contain: content;
+	width: fit-content;
+	align-items: center;
+}
+
+.munta {
+	border-radius: 10px;
+	border: 2px solid rgb(205,205,205);
+    background-color: rgb(55,55,75);
+	width:fit-content
+}
+
+.descompte {
+	color: white;
+}
+
+.veureofertes {
+	color: white;
+	background-color:rgb(55, 0, 255);
+	border:blue;
+	border-radius: 5px;
+	width: 90px;
+}
+
+ul {
+	background-color: rgb(177, 155, 255);
+	overflow: hidden;
+	color:rgb(55, 0, 255)
+ }
+
+ ul li {
+	width: 200px;
+	float: left;
+}
+
+footer {
+	background-color: rgb(147, 117, 255);
+	color:rgb(255, 255, 255);
+}
+
+img {
+	width: 125px;
+	height: 150px;
+	margin: 0.5%;
+	border-radius: 15px;
+    border: 2px solid white;
+	border-color: rgb(155, 155, 155);
+    object-fit: cover;
+}
+
+.cistellindex {
+	float: right;
+}
